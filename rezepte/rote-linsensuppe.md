@@ -28,6 +28,7 @@ Türkische Mercimek Çorbası mit einer Würzbutter halb türkisch (Paprika, Min
 * 1 TL getrocknete Minze
 ### Dazu
 * 1 Zitrone, in Spalten
+* Sumak zum Bestreuen
 
 ## Zubereitung
 
@@ -41,4 +42,4 @@ Linsen abspülen, mit der Brühe dazugeben, aufkochen und zugedeckt etwa 25 Minu
 
 Kurz vor dem Servieren die Butter in einer kleinen Pfanne schmelzen, den Knoblauch darin bei mittlerer Hitze goldgelb rösten (nicht braun werden lassen). Koriander dazu und ein paar Sekunden mitrösten. Vom Herd nehmen, Paprika und Minze einrühren.
 
-Suppe in Teller füllen, die Würzbutter darüberträufeln und mit Zitronenspalten servieren.
+Suppe in Teller füllen, die Würzbutter darüberträufeln, mit Sumak bestreuen und mit Zitronenspalten servieren.
