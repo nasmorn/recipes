@@ -39,7 +39,7 @@ Optionaler Einleitungssatz.
 
 ## Zubereitung
 
-Fließtext, Absätze, Listen.
+Fließtext, Absätze, Listen. Links auf andere Rezepte: [Pita](pita.md)
 
 ## Varianten              ← beliebige weitere Abschnitte
 ```

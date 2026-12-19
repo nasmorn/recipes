@@ -3,7 +3,7 @@
 //   node validate.mjs            all recipes
 //   node validate.mjs -v         also list warnings
 //   node validate.mjs file.md …  only these files
-import { readFileSync, readdirSync } from 'node:fs';
+import { existsSync, readFileSync, readdirSync } from 'node:fs';
 import { join, relative } from 'node:path';
 import { parseRecipe } from './lib/recipe.mjs';
 
@@ -17,7 +17,12 @@ let errorCount = 0, warnCount = 0, clean = 0, ingredients = 0;
 const titles = new Map();
 for (const path of targets) {
   const rel = relative(process.cwd(), path);
-  const { recipe, errors, warnings } = parseRecipe(readFileSync(path, 'utf8'), { file: rel });
+  const text = readFileSync(path, 'utf8');
+  const { recipe, errors, warnings } = parseRecipe(text, { file: rel });
+  text.split('\n').forEach((l, i) => {
+    for (const [, slug] of l.matchAll(/\]\(([a-z0-9-]+)\.md\)/g))
+      if (!existsSync(join(dir, `${slug}.md`))) errors.push({ line: i + 1, message: `Link auf ${slug}.md: Rezept gibt es nicht` });
+  });
   ingredients += recipe.groups.reduce((a, g) => a + g.items.length, 0);
   if (recipe.title) {
     if (titles.has(recipe.title)) errors.push({ line: 1, message: `Titel "${recipe.title}" gibt es schon in ${titles.get(recipe.title)}` });

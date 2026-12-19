@@ -8,6 +8,8 @@ tags: [vegetarisch, Suppe]
 
 Türkische Mercimek Çorbası mit einer Würzbutter halb türkisch (Paprika, Minze), halb ägyptisch (Knoblauch und Koriander in Butter geröstet).
 
+Passt gut dazu: [Pita](pita.md)
+
 ## Zutaten
 ### Für die Suppe
 * 2 EL Olivenöl
